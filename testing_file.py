@@ -70,3 +70,5 @@ print("Text:", resp.text)
 print("Status:", resp.status_code)
 print("Text:", resp.text)
 
+print("Status:", resp.status_code)
+print("Text:", resp.text)
